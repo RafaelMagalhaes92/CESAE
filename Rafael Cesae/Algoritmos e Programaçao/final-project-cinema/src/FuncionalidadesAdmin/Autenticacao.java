@@ -8,7 +8,7 @@ public class Autenticacao {
 
     /**
      *
-     * @return false se as credenciais estiverem erradas e true
+     * @return false se as credenciais estiverem erradas e true se corretas
      * @throws FileNotFoundException Se o ficheiro nao existir
      */
     public static boolean autenticacao() throws FileNotFoundException {

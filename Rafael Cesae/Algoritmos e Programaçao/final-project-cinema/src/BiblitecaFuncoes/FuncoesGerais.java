@@ -287,6 +287,16 @@ public class FuncoesGerais {
             System.out.print(letra);
         }
     }
+
+    /**
+     * Funçao para imprimir as letras do alfabeto de A a Z
+     * @param numero Um número inteiro que nao seja maior que 26
+     */
+    public static void imprimirletrasAlfabeto (int numero) {
+        String [] alfabeto = {"A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"};
+        //Lançar uma excepçao caso o número seja mais que as letras do alfabeto ?
+        System.out.print(alfabeto[numero] + "   ");
+    }
 }
 
 

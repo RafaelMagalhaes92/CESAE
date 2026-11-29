@@ -7,6 +7,10 @@ import java.util.Scanner;
 import static BiblitecaFuncoes.FuncoesGerais.imprimirFicheiro;
 
 public class ConsultarFicheiros {
+    /**
+     * Função para consultar os ficheiros do GrandeEcra
+     * @throws FileNotFoundException caso o ficheiro nao exista
+     */
     public static void consultarFicheiros() throws FileNotFoundException {
         Scanner input = new Scanner(System.in);
         int opcao;

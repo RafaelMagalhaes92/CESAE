@@ -63,6 +63,7 @@ public class VizualizarMapaSala {
     public static void visualizarMapa(String caminho) throws FileNotFoundException {
         int lugarDisponivel=0, lugarOcupado=0, lotacao;
         double taxaOcupacao;
+
         String[][] matriz = lerFicheiroParaMatrizComCabecalho(caminho, ";");
         System.out.print("   ");
         for (int c = 0; c < matriz[0].length; c++) {
@@ -70,7 +71,7 @@ public class VizualizarMapaSala {
         }
         System.out.println();
         for (int i = 0; i < matriz.length; i++) {
-            imprimirAlfabeto(i);
+            imprimirletrasAlfabeto(i);
             for (int j = 0; j < matriz[0].length; j++) {
                 if (matriz[i][j].equals("0")) {
                     lugarDisponivel++;
@@ -94,4 +95,6 @@ public class VizualizarMapaSala {
         System.out.println(" Taxa de ocupação             : " + taxaOcupacao + "%");
         System.out.println("-----------------------------------------------\n");
     }
+
+
 }

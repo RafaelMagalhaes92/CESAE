@@ -4,6 +4,7 @@ import java.io.FileNotFoundException;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
+import static BiblitecaFuncoes.FuncoesGerais.imprimirFicheiro;
 import static FuncionalidadesAdmin.Autenticacao.autenticacao;
 import static Menus.MenuAdmin.menuAdmin;
 import static Menus.MenuCliente.menuCliente;
@@ -49,6 +50,7 @@ public class MenuInicial {
                     break;
                 case 0:
                     System.out.println("A Encerrar...");
+                    imprimirFicheiro("GrandeEcraFicheiros/GrandeEcra_Copyright.txt");
                     break;
                 case -1:
                     break;
