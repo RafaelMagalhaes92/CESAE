@@ -4,7 +4,7 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
-import static BiblitecaFuncoes.FuncoesGerais.contarNumeroLinhas;
+import static BiblitecaFuncoes.FuncoesGerais.*;
 
 public class EstatisticaVendas {
     /**
@@ -44,7 +44,9 @@ public class EstatisticaVendas {
 
             //Valor médio por bilhete
             valorMedio = totalVendas / numeroBilhetes;
-            System.out.println(("Valor médio por bilhete: " + valorMedio + " EUR\n"));
+            System.out.println(("Valor médio por bilhete: " + valorMedio + " EUR"));
         }
+        esperarEnter();
+        limparConsole();
     }
 }

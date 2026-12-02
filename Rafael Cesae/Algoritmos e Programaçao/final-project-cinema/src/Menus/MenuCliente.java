@@ -4,13 +4,19 @@ import java.io.FileNotFoundException;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
+import static BiblitecaFuncoes.FuncoesGerais.esperarEnter;
+import static BiblitecaFuncoes.FuncoesGerais.limparConsole;
 import static FuncionalidadesCliente.ConsultarCartazCine.consultarCartaz;
 import static FuncionalidadesCliente.NovoRegisto.novoRegisto;
 import static FuncionalidadesCliente.PesquisarFilmes.pesquisarFilme;
-import static FuncionalidadesCliente.ReservarBilhetes.reservarBilhete;
+import static FuncionalidadesCliente.ReservarBilhetes.salaParaReservarBilhete;
 import static FuncionalidadesCliente.VizualizarMapaSala.escolherSala;
 
 public class MenuCliente {
+    /**
+     * Função para visualizar o menu de cliente
+     * @throws FileNotFoundException Caso o ficheiro não exista
+     */
     public static void menuCliente() throws FileNotFoundException {
         Scanner input = new Scanner(System.in);
         int opcao;
@@ -43,19 +49,24 @@ public class MenuCliente {
 
             switch (opcao) {
                 case 1:
+                    limparConsole();
                     novoRegisto();
                     break;
                 case 2:
+                    limparConsole();
                     consultarCartaz();
                     break;
                 case 3:
+                    limparConsole();
                     pesquisarFilme();
                     break;
                 case 4:
+                    limparConsole();
                     escolherSala();
                     break;
                 case 5:
-                    reservarBilhete();
+                    limparConsole();
+                    salaParaReservarBilhete();
                     break;
                 case 6:
                     //Recomendar filmes
@@ -65,6 +76,7 @@ public class MenuCliente {
                     break;
                 case 0:
                     System.out.println("Aguarde um momento ...\n");
+                    limparConsole();
                     break;
                 case -1:
                     break;

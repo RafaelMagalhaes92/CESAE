@@ -4,6 +4,9 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
+import static BiblitecaFuncoes.FuncoesGerais.esperarEnter;
+import static BiblitecaFuncoes.FuncoesGerais.limparConsole;
+
 public class ReceitaPorFilme {
     /**
      * Função que mostra a receita de um filme escolhido pelo cliente
@@ -43,7 +46,8 @@ public class ReceitaPorFilme {
             System.out.println("Receita total                 : " + totalVendas + " EUR");
             System.out.println("------------------------------------------------------------------------");
         }
-
+        esperarEnter();
+        limparConsole();
     }
 
 }

@@ -11,6 +11,7 @@ public class VizualizarMapaSala {
 
     /**
      * Função para escolher uma das Salas existentes
+     *
      * @throws FileNotFoundException caso o ficheiro dos dados da sala nao exista
      */
     public static void escolherSala() throws FileNotFoundException {
@@ -24,10 +25,10 @@ public class VizualizarMapaSala {
         System.out.println("3- Sala Sol");
         int opcao = 0;
 
-        while(c == false) {
+        while (c == false) {
             try {
                 opcao = input.nextInt();
-                if(opcao >= 1 && opcao <= 3) {
+                if (opcao >= 1 && opcao <= 3) {
                     c = true;
                 } else {
                     System.out.println("Introduza um número inteiro entre 1 e 3.");
@@ -36,7 +37,6 @@ public class VizualizarMapaSala {
                 System.out.println("Introduza um número inteiro entre 1 e 3.");
             }
         }
-
 
 
         switch (opcao) {
@@ -57,17 +57,18 @@ public class VizualizarMapaSala {
 
     /**
      * Função para visualizar: o mapa de cada sala escolhida, os seus lugares (disponíveis, ocupados e totais) e taxa de ocupação.
+     *
      * @param caminho Caminho do ficheiro com a informaçao das salas
      * @throws FileNotFoundException caso o ficheiro nao exista
      */
     public static void visualizarMapa(String caminho) throws FileNotFoundException {
-        int lugarDisponivel=0, lugarOcupado=0, lotacao;
+        int lugarDisponivel = 0, lugarOcupado = 0, lotacao;
         double taxaOcupacao;
 
         String[][] matriz = lerFicheiroParaMatrizComCabecalho(caminho, ";");
         System.out.print("   ");
         for (int c = 0; c < matriz[0].length; c++) {
-            System.out.print("  "+(c + 1));
+            System.out.print("  " + (c + 1));
         }
         System.out.println();
         for (int i = 0; i < matriz.length; i++) {
@@ -85,7 +86,7 @@ public class VizualizarMapaSala {
         }
 
         lotacao = lugarDisponivel + lugarOcupado;
-        taxaOcupacao = (lugarOcupado*100.0)/lotacao;
+        taxaOcupacao = (lugarOcupado * 100.0) / lotacao;
         System.out.println("-----------------------------------------------");
         System.out.println(" O - Disponível | X - Ocupado ");
         System.out.println("-----------------------------------------------");
@@ -93,8 +94,9 @@ public class VizualizarMapaSala {
         System.out.println(" Lugares disponíveis          : " + lugarDisponivel);
         System.out.println(" Lugares ocupados             : " + lugarOcupado);
         System.out.println(" Taxa de ocupação             : " + taxaOcupacao + "%");
-        System.out.println("-----------------------------------------------\n");
+        System.out.println("-----------------------------------------------");
 
-
+        esperarEnter();
+        limparConsole();
     }
 }

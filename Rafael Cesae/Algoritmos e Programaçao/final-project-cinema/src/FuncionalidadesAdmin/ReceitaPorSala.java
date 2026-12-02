@@ -4,6 +4,9 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
+import static BiblitecaFuncoes.FuncoesGerais.esperarEnter;
+import static BiblitecaFuncoes.FuncoesGerais.limparConsole;
+
 public class ReceitaPorSala {
     /**
      * Função que mostra a receita de bilhetes e receita total das salas de cinema
@@ -42,9 +45,10 @@ public class ReceitaPorSala {
         System.out.println("Sala Mar        " + bilhetesMar + "          " + totalVendasMar);
         System.out.println("Sala Mar        " + bilhetesTerra + "          " + totalVendasTerra);
         System.out.println("Sala Mar        " + bilhetesSol + "          " + totalVendasSol);
-        System.out.println("------------------------------------------------------------------------\n");
+        System.out.println("------------------------------------------------------------------------");
 
-
+        esperarEnter();
+        limparConsole();
 
     }
 }

@@ -3,6 +3,9 @@ package FuncionalidadesCliente;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
+import static BiblitecaFuncoes.FuncoesGerais.esperarEnter;
+import static BiblitecaFuncoes.FuncoesGerais.limparConsole;
+
 public class NovoRegisto {
     /**
      * Efectua o Registo de dados de um novo cliente (nome, contacto e Email).
@@ -34,11 +37,14 @@ public class NovoRegisto {
         System.out.print(" Email: ");
         email = input.next();
 
-        System.out.println("\n---------------------------------------------------");
+        System.out.println("\n------------------------------------------------");
         System.out.println("================ Cliente inserido ================");
         System.out.println(" Nome:                 :" + nome);
         System.out.println(" Contacto:             :" + contacto);
         System.out.println(" Email:                :" + email);
-        System.out.println("---------------------------------------------------\n");
+        System.out.println("--------------------------------------------------");
+
+        esperarEnter();
+        limparConsole();
     }
 }

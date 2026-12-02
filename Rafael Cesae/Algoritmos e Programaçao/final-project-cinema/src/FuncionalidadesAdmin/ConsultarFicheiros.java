@@ -4,7 +4,7 @@ import java.io.FileNotFoundException;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
-import static BiblitecaFuncoes.FuncoesGerais.imprimirFicheiro;
+import static BiblitecaFuncoes.FuncoesGerais.*;
 
 public class ConsultarFicheiros {
     /**
@@ -89,6 +89,9 @@ public class ConsultarFicheiros {
                     System.out.println("=== Opção Inválida ===\n");
             }
         } while (opcao != 0);
+
+        esperarEnter();
+        limparConsole();
     }
 }
 

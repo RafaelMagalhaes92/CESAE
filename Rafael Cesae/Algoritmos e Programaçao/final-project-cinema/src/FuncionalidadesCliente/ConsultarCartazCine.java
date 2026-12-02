@@ -2,7 +2,7 @@ package FuncionalidadesCliente;
 
 import java.io.FileNotFoundException;
 
-import static BiblitecaFuncoes.FuncoesGerais.imprimirFicheiro;
+import static BiblitecaFuncoes.FuncoesGerais.*;
 
 public class ConsultarCartazCine {
     /**
@@ -13,5 +13,8 @@ public class ConsultarCartazCine {
         System.out.println();
         imprimirFicheiro("GrandeEcraFicheiros/GrandeEcra_Cartaz.txt");
         System.out.println();
+
+        esperarEnter();
+        limparConsole();
     }
 }

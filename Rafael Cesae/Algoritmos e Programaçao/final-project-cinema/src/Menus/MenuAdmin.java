@@ -4,6 +4,7 @@ import java.io.FileNotFoundException;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
+import static BiblitecaFuncoes.FuncoesGerais.limparConsole;
 import static FuncionalidadesAdmin.ConsultarFicheiros.consultarFicheiros;
 import static FuncionalidadesAdmin.EstatisticaVendas.estatisticaVendas;
 import static FuncionalidadesAdmin.ReceitaPorFilme.receitaFilme;
@@ -46,21 +47,26 @@ public class MenuAdmin {
 
             switch (opcao) {
                 case 1:
+                    limparConsole();
                     consultarFicheiros();
                     break;
                 case 2:
+                    limparConsole();
                     estatisticaVendas();
                     break;
                 case 3:
+                    limparConsole();
                     receitaSala();
                     break;
                 case 4:
+                    limparConsole();
                     receitaFilme();
                     break;
                 case 5:
                     //Top 3 filmes com maior receita
                     break;
                 case 6:
+                    limparConsole();
                     adminEscolherSala();
                     break;
                 case 0:

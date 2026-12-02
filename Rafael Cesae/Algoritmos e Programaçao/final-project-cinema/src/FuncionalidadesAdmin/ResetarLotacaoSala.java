@@ -58,7 +58,7 @@ public class ResetarLotacaoSala {
 
             switch (opcao) {
                 case 1:
-                    resetarLotacaoSala("GrandeEcraFicheiros/Sala_Mar_copia.csv", "Mar");
+                    resetarLotacaoSala("GrandeEcraFicheiros/Sala_Mar.csv", "Mar");
                     break;
                 case 2:
                     resetarLotacaoSala("GrandeEcraFicheiros/Sala_Terra.csv", "Terra");
@@ -104,6 +104,9 @@ public class ResetarLotacaoSala {
         System.out.println("Sala                         : " + sala);
         System.out.println("Lugares libertados           : " + lugarOcupado);
         System.out.println("Lugares disponíveis          : " + totalLugares + " de " + totalLugares);
-        System.out.println("--------------------------------------------\n");
+        System.out.println("--------------------------------------------");
+
+        esperarEnter();
+        limparConsole();
     }
 }

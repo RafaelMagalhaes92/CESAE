@@ -8,6 +8,26 @@ import java.util.Scanner;
 public class FuncoesGerais {
 
     /**
+     * Limpa a console, imprimindo várias linhas em branco
+     * para afastar o conteúdo apresentado anteriormente.
+     */
+    public static void limparConsole() {
+        for (int i = 0; i < 30; i++) {
+            System.out.println();
+        }
+    }
+
+    /**
+     *Aguarda que o utilizador pressione a tecla ENTER
+     * para continuar a execução do programa.
+     */
+    public static void esperarEnter() {
+        Scanner input = new Scanner(System.in);
+        System.out.println("\nPressione ENTER para continuar...");
+        input.nextLine();
+    }
+
+    /**
      * Imprime o contéudo de um ficheiro
      *
      * @param caminho Caminho do ficheiro a ser lido
@@ -23,19 +43,6 @@ public class FuncoesGerais {
         }
     }
 
-    public static void escreverFicheiro(String caminho) throws FileNotFoundException {
-        File file = new File(caminho);
-        PrintWriter printWriter = new PrintWriter(file);
-        String conteudo;
-
-
-        Scanner input = new Scanner(System.in);
-        System.out.println("Introduza o conteudo do seu ficheiro.");
-        conteudo = input.nextLine(); // Pede ao utilizador para escrever no ficheiro
-
-        printWriter.println(conteudo); //Escreve no ficheiro o conteudo
-        printWriter.close();
-    }
 
     /**
      * Função que permite escrever num ficheiro o conteudo de uma matriz
@@ -60,42 +67,6 @@ public class FuncoesGerais {
     }
 
 
-    public static void criarFicheiro(String caminho) throws FileNotFoundException {
-        File file = new File(caminho);
-        PrintWriter printWriter = new PrintWriter(file);
-
-        printWriter.println();
-
-    }
-
-    public static void copiarFicheiro(String caminhoOriginal, String caminhoCopia) throws FileNotFoundException {
-        File ficheiroOriginal = new File(caminhoOriginal);
-        Scanner sc = new Scanner((ficheiroOriginal));
-
-        File ficheiroCopia = new File(caminhoCopia);
-        PrintWriter printWriter = new PrintWriter(ficheiroCopia);
-
-        while (sc.hasNextLine()) {
-            String linhaAtual = sc.nextLine();
-            printWriter.println(linhaAtual);
-        }
-        printWriter.close();
-    }
-
-    public static int somaNumerosFicheiro(String caminho) throws FileNotFoundException {
-        File file = new File(caminho);
-        Scanner sc = new Scanner(file);
-
-        int total = 0;
-
-        while (sc.hasNextInt()) {
-            int numero = sc.nextInt();
-            total += numero;
-        }
-        return total;
-    }
-
-
     /**
      * @param caminho Caminho do ficheiro a ser lido
      * @return Número de linhas de um ficheiro
@@ -112,19 +83,6 @@ public class FuncoesGerais {
             sc.nextLine();
         }
         return contadorLinhas;
-    }
-
-    public static int contarNumeroPalavras(String caminho) throws FileNotFoundException {
-        File file = new File(caminho);
-        Scanner sc = new Scanner(file);
-
-        int contadorPalavras = 0;
-
-        while (sc.hasNextLine()) {
-            contadorPalavras++;
-            sc.next();
-        }
-        return contadorPalavras;
     }
 
 
@@ -147,6 +105,13 @@ public class FuncoesGerais {
 
     }
 
+    /**
+     * Função que lê um ficheiro e passa o conteúdo para uma matriz ignorando o cabeçalho
+     * @param caminho Caminho do ficheiro a ser lido
+     * @param separador caráter de separação das colunas em cada linha
+     * @return Retorna uma matriz com todos os dados do ficheiro excepto o cabeçalho
+     * @throws FileNotFoundException
+     */
     public static String[][] lerFicheiroParaMatrizSemCabecalho(String caminho, String separador) throws FileNotFoundException {
 
         int numeroLinhasFicheiro = contarNumeroLinhas(caminho);
@@ -228,90 +193,66 @@ public class FuncoesGerais {
 
 
     /**
-     * Função que recebe uma letra do alfabeto (A a Z) e relaciona com um número até (1 a 26)
-     * @param letra Letra do alfabeto a receber
+     * Função DEMONÍACA que recebe uma letra do alfabeto (A a Z) e relaciona com um número até (1 a 26)
+     * @param letra Recebe uma letra do alfabeto como parámetro
+     * @return Retorna um número inteiro correspondente à letra
      */
-    public static void alfabetoParaNumero(String letra) {
-        int valor;
+    public static int alfabetoParaNumero(String letra) {
+        int valor= 0;
         if (letra.equalsIgnoreCase("A")) {
             valor = 1;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("B")) {
             valor = 2;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("C")) {
             valor = 3;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("D")) {
             valor = 4;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("E")) {
             valor = 5;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("F")) {
             valor = 6;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("G")) {
             valor = 7;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("H")) {
             valor = 8;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("I")) {
             valor = 9;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("J")) {
             valor = 10;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("K")) {
             valor = 11;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("L")) {
             valor = 12;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("M")) {
             valor = 13;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("N")) {
             valor = 14;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("O")) {
             valor = 15;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("P")) {
             valor = 16;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("Q")) {
             valor = 17;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("R")) {
             valor = 18;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("S")) {
             valor = 19;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("T")) {
             valor = 20;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("U")) {
             valor = 21;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("V")) {
             valor = 22;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("W")) {
             valor = 23;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("X")) {
             valor = 24;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("Y")) {
             valor = 25;
-            System.out.print(valor);
         } else if (letra.equalsIgnoreCase("Z")) {
             valor = 26;
-            System.out.print(valor);
         }
+        return valor;
     }
 
     /**

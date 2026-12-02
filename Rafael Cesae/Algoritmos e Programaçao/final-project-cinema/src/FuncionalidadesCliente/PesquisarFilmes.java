@@ -4,6 +4,9 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
+import static BiblitecaFuncoes.FuncoesGerais.esperarEnter;
+import static BiblitecaFuncoes.FuncoesGerais.limparConsole;
+
 public class PesquisarFilmes {
 
     /**
@@ -40,8 +43,10 @@ public class PesquisarFilmes {
         if(cfilmes == 0) {
             System.out.println("-------------------------------------------------------");
             System.out.println("\n[ Não foram encontrados filmes para este género :( ]\n");
-            System.out.println("-------------------------------------------------------\n");
+            System.out.println("-------------------------------------------------------");
         }
+        esperarEnter();
+        limparConsole();
     }
 
 }
