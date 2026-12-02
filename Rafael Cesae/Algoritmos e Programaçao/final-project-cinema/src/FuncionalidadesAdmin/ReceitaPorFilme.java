@@ -5,6 +5,10 @@ import java.io.FileNotFoundException;
 import java.util.Scanner;
 
 public class ReceitaPorFilme {
+    /**
+     * Função que mostra a receita de um filme escolhido pelo cliente
+     * @throws FileNotFoundException Caso o ficheiro não exista
+     */
     public static void receitaFilme() throws FileNotFoundException {
         int numeroBilhetes = 0;
         double totalVendas = 0;

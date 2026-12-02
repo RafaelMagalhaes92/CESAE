@@ -11,6 +11,10 @@ import static FuncionalidadesAdmin.ReceitaPorSala.receitaSala;
 import static FuncionalidadesAdmin.ResetarLotacaoSala.adminEscolherSala;
 
 public class MenuAdmin {
+    /**
+     * Função para mostrar o menu de admin
+     * @throws FileNotFoundException Caso o ficheiro não exista
+     */
     public static void menuAdmin() throws FileNotFoundException {
         Scanner input = new Scanner(System.in);
         int opcao;

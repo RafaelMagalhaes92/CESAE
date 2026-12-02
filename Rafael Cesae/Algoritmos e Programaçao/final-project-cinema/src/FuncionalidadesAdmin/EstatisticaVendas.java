@@ -7,6 +7,10 @@ import java.util.Scanner;
 import static BiblitecaFuncoes.FuncoesGerais.contarNumeroLinhas;
 
 public class EstatisticaVendas {
+    /**
+     * Função que mostra as estatisticas de vendas de bilhetes
+     * @throws FileNotFoundException Caso o ficheiro não exista
+     */
     public static void estatisticaVendas() throws FileNotFoundException {
         File ficheiro = new File("GrandeEcraFicheiros/GrandeEcra_Bilhetes.csv");
         Scanner sc = new Scanner(ficheiro);

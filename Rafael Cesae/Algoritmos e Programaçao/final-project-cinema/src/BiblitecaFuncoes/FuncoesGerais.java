@@ -228,90 +228,89 @@ public class FuncoesGerais {
 
 
     /**
-     * Função demoníaca que imprime o Alfabeto
-     *
-     * @param valor recebe um inteiro
+     * Função que recebe uma letra do alfabeto (A a Z) e relaciona com um número até (1 a 26)
+     * @param letra Letra do alfabeto a receber
      */
-    public static void imprimirAlfabeto(int valor) {
-        String letra;
-        if (valor == 0) {
-            letra = "A   ";
-            System.out.print(letra);
-        } else if (valor == 1) {
-            letra = "B   ";
-            System.out.print(letra);
-        } else if (valor == 2) {
-            letra = "C   ";
-            System.out.print(letra);
-        } else if (valor == 3) {
-            letra = "D   ";
-            System.out.print(letra);
-        } else if (valor == 4) {
-            letra = "E   ";
-            System.out.print(letra);
-        } else if (valor == 5) {
-            letra = "F   ";
-            System.out.print(letra);
-        } else if (valor == 6) {
-            letra = "G   ";
-            System.out.print(letra);
-        } else if (valor == 7) {
-            letra = "H   ";
-            System.out.print(letra);
-        } else if (valor == 8) {
-            letra = "I   ";
-            System.out.print(letra);
-        } else if (valor == 9) {
-            letra = "J   ";
-            System.out.print(letra);
-        } else if (valor == 10) {
-            letra = "K   ";
-            System.out.print(letra);
-        } else if (valor == 11) {
-            letra = "L   ";
-            System.out.print(letra);
-        } else if (valor == 12) {
-            letra = "M   ";
-            System.out.print(letra);
-        } else if (valor == 13) {
-            letra = "N   ";
-            System.out.print(letra);
-        } else if (valor == 14) {
-            letra = "O   ";
-            System.out.print(letra);
-        } else if (valor == 15) {
-            letra = "P   ";
-            System.out.print(letra);
-        } else if (valor == 16) {
-            letra = "Q   ";
-            System.out.print(letra);
-        } else if (valor == 17) {
-            letra = "R   ";
-            System.out.print(letra);
-        } else if (valor == 18) {
-            letra = "S   ";
-            System.out.print(letra);
-        } else if (valor == 19) {
-            letra = "T   ";
-            System.out.print(letra);
-        } else if (valor == 20) {
-            letra = "U   ";
-            System.out.print(letra);
-        } else if (valor == 21) {
-            letra = "V   ";
-            System.out.print(letra);
-        } else if (valor == 22) {
-            letra = "W   ";
-            System.out.print(letra);
-        } else if (valor == 23) {
-            letra = "X   ";
-            System.out.print(letra);
-        } else if (valor == 24) {
-            letra = "Y   ";
-            System.out.print(letra);
-        } else if (valor == 25) {
-            letra = "Z   ";
-            System.out.print(letra);
+    public static void alfabetoParaNumero(String letra) {
+        int valor;
+        if (letra.equalsIgnoreCase("A")) {
+            valor = 1;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("B")) {
+            valor = 2;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("C")) {
+            valor = 3;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("D")) {
+            valor = 4;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("E")) {
+            valor = 5;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("F")) {
+            valor = 6;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("G")) {
+            valor = 7;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("H")) {
+            valor = 8;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("I")) {
+            valor = 9;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("J")) {
+            valor = 10;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("K")) {
+            valor = 11;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("L")) {
+            valor = 12;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("M")) {
+            valor = 13;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("N")) {
+            valor = 14;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("O")) {
+            valor = 15;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("P")) {
+            valor = 16;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("Q")) {
+            valor = 17;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("R")) {
+            valor = 18;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("S")) {
+            valor = 19;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("T")) {
+            valor = 20;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("U")) {
+            valor = 21;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("V")) {
+            valor = 22;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("W")) {
+            valor = 23;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("X")) {
+            valor = 24;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("Y")) {
+            valor = 25;
+            System.out.print(valor);
+        } else if (letra.equalsIgnoreCase("Z")) {
+            valor = 26;
+            System.out.print(valor);
         }
     }
 

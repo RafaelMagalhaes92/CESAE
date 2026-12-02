@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class Autenticacao {
 
     /**
-     *
+     * Função de autenticação do admin
      * @return false se as credenciais estiverem erradas e true se corretas
      * @throws FileNotFoundException Se o ficheiro nao existir
      */
