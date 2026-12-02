@@ -8,6 +8,7 @@ import static FuncionalidadesAdmin.ConsultarFicheiros.consultarFicheiros;
 import static FuncionalidadesAdmin.EstatisticaVendas.estatisticaVendas;
 import static FuncionalidadesAdmin.ReceitaPorFilme.receitaFilme;
 import static FuncionalidadesAdmin.ReceitaPorSala.receitaSala;
+import static FuncionalidadesAdmin.ResetarLotacaoSala.adminEscolherSala;
 
 public class MenuAdmin {
     public static void menuAdmin() throws FileNotFoundException {
@@ -16,7 +17,7 @@ public class MenuAdmin {
 
         do {
 
-            System.out.println("=========== ADMIN =========== \n");
+            System.out.println("============= ADMIN ============= \n");
 
             System.out.println("1 - Consultar Ficheiros");
             System.out.println("2 - Estatisticas gerais de vendas");
@@ -56,7 +57,7 @@ public class MenuAdmin {
                     //Top 3 filmes com maior receita
                     break;
                 case 6:
-                    //Resetar lotação de uma sala
+                    adminEscolherSala();
                     break;
                 case 0:
                     System.out.println("Aguarde um momento ...\n");

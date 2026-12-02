@@ -16,6 +16,7 @@ public class VizualizarMapaSala {
     public static void escolherSala() throws FileNotFoundException {
 
         boolean c = false;
+        Scanner input = new Scanner(System.in);
 
         System.out.println("Selecione uma sala:");
         System.out.println("1- Sala Mar");
@@ -25,7 +26,6 @@ public class VizualizarMapaSala {
 
         while(c == false) {
             try {
-                Scanner input = new Scanner(System.in);
                 opcao = input.nextInt();
                 if(opcao >= 1 && opcao <= 3) {
                     c = true;
@@ -94,7 +94,7 @@ public class VizualizarMapaSala {
         System.out.println(" Lugares ocupados             : " + lugarOcupado);
         System.out.println(" Taxa de ocupação             : " + taxaOcupacao + "%");
         System.out.println("-----------------------------------------------\n");
+
+
     }
-
-
 }

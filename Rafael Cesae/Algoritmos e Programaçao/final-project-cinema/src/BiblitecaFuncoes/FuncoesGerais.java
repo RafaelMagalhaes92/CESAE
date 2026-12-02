@@ -9,6 +9,7 @@ public class FuncoesGerais {
 
     /**
      * Imprime o contéudo de um ficheiro
+     *
      * @param caminho Caminho do ficheiro a ser lido
      * @throws FileNotFoundException caso o ficheiro não exista
      */
@@ -35,6 +36,29 @@ public class FuncoesGerais {
         printWriter.println(conteudo); //Escreve no ficheiro o conteudo
         printWriter.close();
     }
+
+    /**
+     * Função que permite escrever num ficheiro o conteudo de uma matriz
+     * @param matriz Matriz que se pertende escrever
+     * @param caminho Caminho do ficheiro a ser escrito
+     * @param separador Separador que se pertende usar para separar os elementos da matriz
+     * @throws FileNotFoundException Caso o ficheiro não exista
+     */
+    public static void escreverMatrizNoFicheiro(String[][]matriz, String caminho, String separador) throws FileNotFoundException {
+        File file = new File(caminho);
+        PrintWriter pw = new PrintWriter(file);
+        for (int i = 0; i < matriz.length; i++) {
+            for (int j = 0; j < matriz[i].length; j++) {
+                pw.print(matriz[i][j]);
+                if (j < matriz[i].length - 1) {
+                    pw.print(separador);
+                }
+            }
+            pw.println();
+        }
+        pw.close();
+    }
+
 
     public static void criarFicheiro(String caminho) throws FileNotFoundException {
         File file = new File(caminho);
@@ -73,7 +97,6 @@ public class FuncoesGerais {
 
 
     /**
-     *
      * @param caminho Caminho do ficheiro a ser lido
      * @return Número de linhas de um ficheiro
      * @throws FileNotFoundException caso o ficheiro não exista
@@ -107,7 +130,8 @@ public class FuncoesGerais {
 
     /**
      * Função para contar o número de colunas de um ficheiro
-     * @param caminho Caminho do ficheiro a ser lido
+     *
+     * @param caminho   Caminho do ficheiro a ser lido
      * @param separador caráter de separação das colunas da primeira linha
      * @return o número de colunas de um ficheiro
      * @throws FileNotFoundException Se o ficheiro não existir
@@ -155,7 +179,8 @@ public class FuncoesGerais {
 
     /**
      * Função que lê um ficheiro e passa o conteúdo para uma matriz incluindo cabeçalho
-     * @param caminho Caminho do ficheiro a ser lido
+     *
+     * @param caminho   Caminho do ficheiro a ser lido
      * @param separador caráter de separação das colunas em cada linha
      * @return uma matriz com todos os dados do ficheiro
      * @throws FileNotFoundException se o ficheiro não existir
@@ -189,6 +214,7 @@ public class FuncoesGerais {
 
     /**
      * Função que imprime uma matriz
+     *
      * @param matriz Matriz a ser imprimida
      */
     public static void imprimirMatriz(String[][] matriz) {
@@ -203,6 +229,7 @@ public class FuncoesGerais {
 
     /**
      * Função demoníaca que imprime o Alfabeto
+     *
      * @param valor recebe um inteiro
      */
     public static void imprimirAlfabeto(int valor) {
@@ -290,10 +317,11 @@ public class FuncoesGerais {
 
     /**
      * Funçao para imprimir as letras do alfabeto de A a Z
+     *
      * @param numero Um número inteiro que nao seja maior que 26
      */
-    public static void imprimirletrasAlfabeto (int numero) {
-        String [] alfabeto = {"A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"};
+    public static void imprimirletrasAlfabeto(int numero) {
+        String[] alfabeto = {"A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"};
         //Lançar uma excepçao caso o número seja mais que as letras do alfabeto ?
         System.out.print(alfabeto[numero] + "   ");
     }

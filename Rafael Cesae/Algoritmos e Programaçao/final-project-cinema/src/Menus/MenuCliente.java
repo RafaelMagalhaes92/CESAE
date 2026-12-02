@@ -7,6 +7,7 @@ import java.util.Scanner;
 import static FuncionalidadesCliente.ConsultarCartazCine.consultarCartaz;
 import static FuncionalidadesCliente.NovoRegisto.novoRegisto;
 import static FuncionalidadesCliente.PesquisarFilmes.pesquisarFilme;
+import static FuncionalidadesCliente.ReservarBilhetes.reservarBilhete;
 import static FuncionalidadesCliente.VizualizarMapaSala.escolherSala;
 
 public class MenuCliente {
@@ -54,7 +55,7 @@ public class MenuCliente {
                     escolherSala();
                     break;
                 case 5:
-                    //Reservar bilhetes
+                    reservarBilhete();
                     break;
                 case 6:
                     //Recomendar filmes
